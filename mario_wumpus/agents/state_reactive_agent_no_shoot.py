@@ -140,6 +140,5 @@ class StateReactiveAgentNoShoot(BaseAgent):
         # if legal_actions:
         #     return self.rng.choice(legal_actions)
         
-        for c in self.casas_suspeitas:
-            print(c)
+
         return Action.WAIT
